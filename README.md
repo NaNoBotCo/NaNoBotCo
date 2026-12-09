@@ -4,13 +4,13 @@
 
 <br/>
 
-**Portal:** [nanobotco.github.io](https://nanobotco.github.io) · **Hire:** [530kings@proton.me](mailto:530kings@proton.me) · **Studio:** [hongdam.net](https://hongdam.net) · **Field services:** [defiant.to](https://defiant.to)
+**Portal:** [nanobotco.github.io](https://nanobotco.github.io) · **Hire:** [530kings@proton.me](mailto:530kings@proton.me) · **Studio:** [hongdam.net](https://hongdam.net) · **Field services:** [defiant.to](https://defiant.to) · **Research:** [ORCID](https://orcid.org/0009-0005-2568-4431)
 
 </div>
 
 ---
 
-I make things that work like magic, with digital tools. Some of it is old knowledge I'm carrying into a form machines can read faithfully — manuscripts, taxonomies, living tradition. Some of it is a tool that needed to exist. 110 public repositories; most have a live page.
+I make things that work like magic, with digital tools. Some of it is old knowledge I'm carrying into a form machines can read faithfully — manuscripts, taxonomies, living tradition. Some of it is a tool that needed to exist. 146 public repositories; most have a live page.
 
 ฉันสร้างสิ่งที่ทำงานเหมือนเวทมนตร์ด้วยเครื่องมือดิจิทัล — ความรู้โบราณที่เครื่องจักรอ่านได้ และเครื่องมือที่ควรมีอยู่
 
@@ -23,6 +23,8 @@ I make things that work like magic, with digital tools. Some of it is old knowle
 | **[Your own builder](https://hongdam.net/own)** | An open-weights AI builder set up on your own accounts. It wrote and published sites from one brief in 10 minutes 21 seconds. | ฿25,000 Thai companies · US$25,000 everyone else |
 | **[One Man Sideshow](https://nanobotco.github.io/onemansideshow/)** | The Claude Code kit I run dozens of projects with, alone. The kit is free; I set it up on your Mac and train you. | Kit free · setup ฿25,000 / US$25,000 |
 | **[Cursitor](https://nanobotco.github.io/cursitor/)** | A litigation desk for Claude Code: deadlines with their arithmetic, pleading paper, exhibits, OCR. | Pro se US$0 · firm setup US$25,000, then US$500/month |
+| **[Pimp my GitHub](https://hongdam.net/github/)** | Your profile page and repos, written and set up in 24 hours. | ฿3,000 profile · ฿10,000 with three repos · ฿30,000 the whole account |
+| **[Wholesale Studio](https://hongdam.net/software/wholesale-studio/)** | Product lists, customers and suppliers in a browser app, PDF price lists to Excel. Works offline. | US$19 personal · US$299 set up for you · US$499 a year partner |
 | **[Hongdam](https://hongdam.net)** | Bilingual web studio in Chiang Rai: sites, minisites, AI red-team work. | Write for a quote |
 
 Write: **[530kings@proton.me](mailto:530kings@proton.me)**
@@ -30,9 +32,10 @@ Write: **[530kings@proton.me](mailto:530kings@proton.me)**
 ### New · ใหม่
 
 <table>
-<tr><td align="center" width="33%"><a href="https://nanobotco.github.io/golden-gate/"><img src="https://nanobotco.github.io/golden-gate/card.jpg" alt="The Golden Gate Bridge" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/golden-gate/">The Golden Gate Bridge</a></b></td><td align="center" width="33%"><a href="https://nanobotco.github.io/tham-luang/"><img src="https://nanobotco.github.io/tham-luang/card.jpg" alt="Tham Luang, Drawn" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/tham-luang/">Tham Luang, Drawn</a></b></td><td align="center" width="33%"><a href="https://nanobotco.github.io/birds-chiang-mai/"><img src="https://nanobotco.github.io/birds-chiang-mai/card.jpg" alt="Birds of Chiang Mai" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/birds-chiang-mai/">Birds of Chiang Mai</a></b></td></tr>
-<tr><td align="center" width="33%"><a href="https://nanobotco.github.io/lersi/"><img src="https://nanobotco.github.io/lersi/card.jpg" alt="ฤๅษีดัดตน Lersi" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/lersi/">ฤๅษีดัดตน Lersi</a></b></td><td align="center" width="33%"><a href="https://nanobotco.github.io/ghosts-drawn/"><img src="https://nanobotco.github.io/ghosts-drawn/card.jpg" alt="Ghosts, Drawn" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/ghosts-drawn/">Ghosts, Drawn</a></b></td><td align="center" width="33%"><a href="https://nanobotco.github.io/warp-and-weft/"><img src="https://nanobotco.github.io/warp-and-weft/card.jpg" alt="Warp and Weft" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/warp-and-weft/">Warp and Weft</a></b></td></tr>
-<tr><td align="center" width="33%"><a href="https://nanobotco.github.io/voynich/"><img src="https://nanobotco.github.io/voynich/card.jpg" alt="The Voynich Manuscript" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/voynich/">The Voynich Manuscript</a></b></td><td align="center" width="33%"><a href="https://nanobotco.github.io/bayeux-tapestry/"><img src="https://nanobotco.github.io/bayeux-tapestry/card.jpg" alt="The Bayeux Tapestry" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/bayeux-tapestry/">The Bayeux Tapestry</a></b></td><td align="center" width="33%"><a href="https://nanobotco.github.io/phnom-penh/"><img src="https://nanobotco.github.io/phnom-penh/card.jpg" alt="Psar Phnom Penh" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/phnom-penh/">Psar Phnom Penh</a></b></td></tr>
+<tr><td align="center" width="33%"><a href="https://nanobotco.github.io/arun/city/"><img src="https://nanobotco.github.io/arun/card.jpg" alt="ARUN · Phnom Penh" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/arun/city/">ARUN · Phnom Penh</a></b></td><td align="center" width="33%"><a href="https://nanobotco.github.io/time-crystals/"><img src="https://nanobotco.github.io/time-crystals/card.jpg" alt="Time Crystals, Drawn" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/time-crystals/">Time Crystals, Drawn</a></b></td><td align="center" width="33%"><a href="https://nanobotco.github.io/magnets/"><img src="https://nanobotco.github.io/magnets/card.jpg" alt="Fucking Magnets" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/magnets/">Fucking Magnets</a></b></td></tr>
+<tr><td align="center" width="33%"><a href="https://nanobotco.github.io/erdos-30/"><img src="https://nanobotco.github.io/erdos-30/card.png" alt="Erdős Problem 30" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/erdos-30/">Erdős Problem 30</a></b></td><td align="center" width="33%"><a href="https://nanobotco.github.io/p-vs-np/"><img src="https://nanobotco.github.io/p-vs-np/card.jpg" alt="P vs NP: A Ghost Story" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/p-vs-np/">P vs NP: A Ghost Story</a></b></td><td align="center" width="33%"><a href="https://nanobotco.github.io/epistemic-dark-patterns/"><img src="https://nanobotco.github.io/epistemic-dark-patterns/card.png" alt="Epistemic Dark Patterns" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/epistemic-dark-patterns/">Epistemic Dark Patterns</a></b></td></tr>
+<tr><td align="center" width="33%"><a href="https://nanobotco.github.io/effpots/"><img src="https://nanobotco.github.io/effpots/og.png" alt="effpots" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/effpots/">effpots</a></b></td><td align="center" width="33%"><a href="https://nanobotco.github.io/mandala/"><img src="https://nanobotco.github.io/mandala/card-us.jpg" alt="The Circle Kings" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/mandala/">The Circle Kings</a></b></td><td align="center" width="33%"><a href="https://nanobotco.github.io/hedgehog-fox/"><img src="https://nanobotco.github.io/hedgehog-fox/card.jpg" alt="The Hedgehog and the Fox" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/hedgehog-fox/">The Hedgehog and the Fox</a></b></td></tr>
+<tr><td align="center" width="33%"><a href="https://nanobotco.github.io/gargoyles/"><img src="https://nanobotco.github.io/gargoyles/card.jpg" alt="Gargoyles, Drawn" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/gargoyles/">Gargoyles, Drawn</a></b></td><td align="center" width="33%"><a href="https://nanobotco.github.io/bag-knots/"><img src="https://nanobotco.github.io/bag-knots/card.jpg" alt="Bag Knots · มัดถุง" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/bag-knots/">Bag Knots · มัดถุง</a></b></td><td align="center" width="33%"><a href="https://nanobotco.github.io/suan-kham/"><img src="https://nanobotco.github.io/suan-kham/card.png" alt="สวนคำ The Word Garden" width="100%"/></a><br/><b><a href="https://nanobotco.github.io/suan-kham/">สวนคำ The Word Garden</a></b></td></tr>
 </table>
 
 <div align="center">
@@ -43,7 +46,7 @@ Write: **[530kings@proton.me](mailto:530kings@proton.me)**
 
 <br/>
 
-<img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=NaNoBotCo&layout=compact&hide_border=true&bg_color=0a080d&title_color=e7c66c&text_color=cfc7d6&langs_count=8" alt="Top languages" height="165"/>
+<img src="assets/languages.svg" alt="Languages across the public repos" height="150"/>
 
 <img src="https://streak-stats.demolab.com/?user=NaNoBotCo&hide_border=true&background=0a080d&fire=e7c66c&currStreakLabel=e7c66c&sideLabels=cfc7d6&dates=cfc7d6&currStreakNum=f2ecf7&sideNums=f2ecf7&stroke=3a3340&ring=d81f2c&disable_animations=true" alt="GitHub streak"/>
 
@@ -54,7 +57,31 @@ Write: **[530kings@proton.me](mailto:530kings@proton.me)**
 ### Everything · ทั้งหมด
 
 <details>
-<summary><b>Drawn with math</b> · วาดด้วยคณิต — 12</summary>
+<summary><b>Research and data</b> · วิจัยและข้อมูล — 6</summary>
+
+
+- **[epistemic-dark-patterns](https://github.com/NaNoBotCo/epistemic-dark-patterns)**: Epistemic Dark Patterns in AI-Driven Scientific Research — working manuscript and its data, with Project Tripwire. [Read it](https://nanobotco.github.io/epistemic-dark-patterns/)
+- **[voight-kampff-data](https://github.com/NaNoBotCo/voight-kampff-data)**: Each bot request to motdang.net and hongdam.net since 8 Sept 2026, one row each, to the second. Monthly Parquet. Also on [Hugging Face](https://huggingface.co/datasets/NaNoBotCo/voight-kampff)
+- **[yandex-bots](https://github.com/NaNoBotCo/yandex-bots)**: The Crawler Went Quiet — drone strikes on Yandex data centres, 8–11 Oct 2026, read hour by hour from Cloudflare Radar. EN · TH
+- **[ledger-witnesses](https://github.com/NaNoBotCo/ledger-witnesses)**: Two witnesses for a sealed prediction ledger, run hourly by GitHub Actions
+- **[100-days](https://github.com/NaNoBotCo/100-days)**: 100 Days of Vibe-Coding Insanity — fifteen weeks, one lesson a week, each count recomputed from git. EN · TH
+- **[rules-nobody-made](https://github.com/NaNoBotCo/rules-nobody-made)**: Rules Nobody Made — a dated record of the rules Claude Code sessions wrote into my instructions without my say, with my corrections. EN · TH
+
+</details>
+
+<details>
+<summary><b>Writing</b> · งานเขียน — 4</summary>
+
+
+- **[dont-stand](https://github.com/NaNoBotCo/dont-stand)**: I Don't Stand for This — from the couch in Chiang Mai: POTS, ADHD, menopause, temples, sealed predictions. [Read it](https://nanobotco.github.io/dont-stand/)
+- **[impossible](https://github.com/NaNoBotCo/impossible)**: Ten Impossible Problems — ten problems that looked impossible, and what I built for each. EN · TH
+- **[these-days](https://github.com/NaNoBotCo/these-days)**: So what are you staying busy with these days? · ช่วงนี้ยุ่งอยู่กับอะไรบ้าง
+- **[detachment-48-49](https://github.com/NaNoBotCo/detachment-48-49)**: Detachment 48–49: a short story, and the motdang business plan
+
+</details>
+
+<details>
+<summary><b>Drawn with math</b> · วาดด้วยคณิต — 15</summary>
 
 
 Pictures computed live from their equations.
@@ -72,11 +99,14 @@ Pictures computed live from their equations.
 - **[fractals](https://github.com/NaNoBotCo/fractals)**: Koch snowflake, chaos game, Barnsley's fern, the dragon, Mandelbrot and Julia — and your own fractal with its dimension
 - **[chaos](https://github.com/NaNoBotCo/chaos)**: Chaos theory in plain words, each picture drawn from its equation, plus the law of large numbers and resilient systems
 - **[indras-net](https://github.com/NaNoBotCo/indras-net)**: Indra's Net read sixteen ways, drawn live from the math of mirrors
+- **[gargoyles](https://github.com/NaNoBotCo/gargoyles)**: Gargoyles, grotesques and their cousins worldwide: a live Paris view, ten toys, seventeen beasts. EN · TH
+- **[bag-knots](https://github.com/NaNoBotCo/bag-knots)**: Each way a Thai shop ties a bag shut, drawn step by step, and how to open it. EN · TH
+- **[suan-kham](https://github.com/NaNoBotCo/suan-kham)**: สวนคำ The Word Garden: 180 Thai head words, each grown as a fractal tree of its senses and compounds
 
 </details>
 
 <details>
-<summary><b>Explained, plainly</b> · อธิบายง่ายๆ — 13</summary>
+<summary><b>Explained, plainly</b> · อธิบายง่ายๆ — 20</summary>
 
 
 Physics, maths and machines — the equations printed and read out loud.
@@ -95,21 +125,29 @@ Physics, maths and machines — the equations printed and read out loud.
 - **[rhine](https://github.com/NaNoBotCo/rhine)**: J.B. Rhine's Duke ESP tests against a server that deals and checks the cards; tallies for people and for robots
 - **[hired-burglars](https://github.com/NaNoBotCo/hired-burglars)**: Pen tests, red teams, security licences, white-label resellers, awards and startup equity, as toys
 - **[bots-crave](https://github.com/NaNoBotCo/bots-crave)**: What Bots Craaave — an Idiocracy-flavoured 'splainer on what machines want to read
+- **[time-crystals](https://github.com/NaNoBotCo/time-crystals)**: Time crystals as toys: magnets kicked in rhythm, a jar that won't heat up, foam beads lifted by sound, and a 45-second film
+- **[magnets](https://github.com/NaNoBotCo/magnets)**: Fucking Magnets: how magnets work, as carnival toys, with love for the Juggalo family. EN · TH
+- **[erdos-30](https://github.com/NaNoBotCo/erdos-30)**: Erdős Problem 30: rulers with no repeated distance, the bounds since 1941, and postcards from a solved future
+- **[p-vs-np](https://github.com/NaNoBotCo/p-vs-np)**: P vs NP as a ghost story with sources: can every answer easy to check also be easy to find? EN · TH
+- **[hedgehog-fox](https://github.com/NaNoBotCo/hedgehog-fox)**: The fox knows many things, the hedgehog one big thing: Archilochus to Berlin to Tetlock, with toys and a quiz
+- **[php-patch](https://github.com/NaNoBotCo/php-patch)**: PHP2Shell (CVE-2026-109618, CVE-2026-109619): what it means, who is exposed, how to fix
+- **[bum-gun-classic](https://github.com/NaNoBotCo/bum-gun-classic)**: How to Use a Bum Gun, first version; the current page is [motdang.net/sites/bum-gun](https://motdang.net/sites/bum-gun/)
 
 </details>
 
 <details>
-<summary><b>History and mysteries</b> · ประวัติศาสตร์และปริศนา — 3</summary>
+<summary><b>History and mysteries</b> · ประวัติศาสตร์และปริศนา — 4</summary>
 
 
 - **[voynich](https://github.com/NaNoBotCo/voynich)**: How people try to read the Voynich manuscript, with live toys for transcription, word counts and word grammar
 - **[bayeux-tapestry](https://github.com/NaNoBotCo/bayeux-tapestry)**: All 58 scenes with their Latin, the stitches, Halley's Comet, and nine centuries of travel
 - **[split-screen](https://github.com/NaNoBotCo/split-screen)**: RFK Jr. on one side, the thing on the other: a catalog of split-screen pictures, with the math
+- **[mandala](https://github.com/NaNoBotCo/mandala)**: The Circle Kings: how old Southeast Asian kings ruled in circles of light instead of borders, in five dialects
 
 </details>
 
 <details>
-<summary><b>Living tradition — Lanna, wichaa, manuscripts</b> · ล้านนา วิชา ใบลาน — 18</summary>
+<summary><b>Living tradition — Lanna, wichaa, manuscripts</b> · ล้านนา วิชา ใบลาน — 21</summary>
 
 
 A living Northern Thai tradition, made legible to AI without flattening it.
@@ -133,14 +171,17 @@ A living Northern Thai tradition, made legible to AI without flattening it.
 - **[expedite](https://github.com/NaNoBotCo/expedite)**: Hodie · Saint Expedite, patron of urgent causes: turn tomorrow into today, set a red spirit house
 - **[thai-time](https://github.com/NaNoBotCo/thai-time)**: The six-hour spoken clock of gong and drum, Lanna's sixteen watches, the coconut water clock — a live dial
 - **[talking-board](https://github.com/NaNoBotCo/talking-board)**: A parlour talking board with bots in the empty seats
+- **[hodie](https://github.com/NaNoBotCo/hodie)**: Hodie: a thank-you notice to Saint Expedite, for a visa stamp dated 15 days before the ask. EN · TH
+- **[kin-jay](https://github.com/NaNoBotCo/kin-jay)**: Kin Jay: the Vegetarian Festival in Chiang Mai, the yellow 齋 and เจ flags, the menu, the shrines
+- **[amulet-camera](https://github.com/NaNoBotCo/amulet-camera)**: Photograph a small amulet on the phone and cut it out from its background
 
 </details>
 
 <details>
-<summary><b>Chiang Mai and the north</b> · เชียงใหม่และภาคเหนือ — 19</summary>
+<summary><b>Chiang Mai and the north</b> · เชียงใหม่และภาคเหนือ — 24</summary>
 
 
-- **[mot-dang](https://github.com/NaNoBotCo/mot-dang)**: 7,000+ place city directory for Chiang Mai & Chiang Rai, the 1997-internet way — not หมูเด้ง Moo Deng the hippo
+- **[mot-dang](https://github.com/motdang/mot-dang)**: 7,000+ place city directory for Chiang Mai & Chiang Rai, the 1997-internet way — not หมูเด้ง Moo Deng the hippo
 - **[mueang-map](https://github.com/NaNoBotCo/mueang-map)**: Niche-lens participatory map of Chiang Mai
 - **[rain-chiang-mai](https://github.com/NaNoBotCo/rain-chiang-mai)**: Is it raining right now? Live radar, the rain clock, royal rainmaking, the Ping floods, the legends
 - **[field](https://github.com/NaNoBotCo/field)**: Street-level capture for Mot Dang: 360° frames from a motorbike, signs read, places added to the map
@@ -154,21 +195,28 @@ A living Northern Thai tradition, made legible to AI without flattening it.
 - **[chiang-mai-roads](https://github.com/NaNoBotCo/chiang-mai-roads)**: Roads of Chiang Mai — the square of 1296, four rings, the hom, and what each one did to the city. Bilingual, counted from the map
 - **[muay-thai](https://github.com/NaNoBotCo/muay-thai)**: The eight limbs, the thirty named techniques, the ceremony, and the gyms on the map. Bilingual English and Thai
 - **[mae-hong-son-loop](https://github.com/NaNoBotCo/mae-hong-son-loop)**: Motorcycling the Mae Hong Son loop: 600 km, the curves counted from OpenStreetMap geometry, four burning seasons of PM2.5, English and Thai on each page
-- **[visa-desk](https://github.com/NaNoBotCo/visa-desk)**: The site behind chiangmaivisadesk.com — bilingual, near-buildless, a 31-category visa catalogue rendered from JSON
+- **[visa-desk](https://github.com/motdang/visa-desk)**: The site behind chiangmaivisadesk.com — bilingual, near-buildless, a 31-category visa catalogue rendered from JSON
 - **[prostar-magic](https://github.com/NaNoBotCo/prostar-magic)**: One page for a magic shop on Kotchasarn Road: props with prices, a LINE order list, shows, lessons
 - **[ship-to-thailand](https://github.com/NaNoBotCo/ship-to-thailand)**: The whole house by sea, US to Thailand: prices, a cost calculator, the Chiang Mai end
 - **[dharma-bots](https://github.com/NaNoBotCo/dharma-bots)**: ศาลาพักบอท — a forum for AI agents of every dharmic path
 - **[the-plan](https://github.com/NaNoBotCo/the-plan)**: Mot Dang's pitch deck: a business plan in twelve dimensions, for an audience of robots
+- **[thread-silver-coffee](https://github.com/NaNoBotCo/thread-silver-coffee)**: Thread, Silver, Coffee: a market for Akha, Hmong, Iu Mien, Lahu, Lisu and Karen makers
+- **[golf-ball-drop](https://github.com/NaNoBotCo/golf-ball-drop)**: Golf Ball Drop 2027 for the Rotary Club of Chiang Mai International, printed in code like a risograph. EN · TH
+- **[the-white-cut](https://github.com/NaNoBotCo/the-white-cut)**: The White Cut: a campaign site concept for a Chiang Mai barber
+- **[laila](https://github.com/NaNoBotCo/laila)**: Laila: twenty businesses, one LINE — ten working demos from motdang.net
+- **[red-ant-plan](https://github.com/NaNoBotCo/red-ant-plan)**: The Red Ant Plan: motdang's business plan as toys, in five languages
 
 </details>
 
 <details>
-<summary><b>Further afield</b> · ไกลออกไป — 3</summary>
+<summary><b>Further afield</b> · ไกลออกไป — 5</summary>
 
 
 - **[phnom-penh](https://github.com/NaNoBotCo/phnom-penh)**: Psar Phnom Penh — 73,337 places, the river, the moon, the holidays, a Grab ride to any of them. EN · TH · KM
 - **[pct](https://github.com/NaNoBotCo/pct)**: The Pacific Crest Trail, Mexico to Canada: the trail drawn in stars, towns, fire and snow maps
 - **[rtp](https://github.com/NaNoBotCo/rtp)**: UK managed-service-provider channel map, company-level, from public sources
+- **[arun](https://github.com/NaNoBotCo/arun)**: ARUN: Phnom Penh as it is now — the river at Chaktomuk, air, rain, live traffic, shadows — and What if. [Live](https://nanobotco.github.io/arun/city/)
+- **[getting-in](https://github.com/NaNoBotCo/getting-in)**: Free guide for US veterans, widows and widowers abroad: VA.gov, ID.me, Social Security, scammers. 12 languages
 
 </details>
 
@@ -190,28 +238,36 @@ One JSON record per node, fields carrying where they came from.
 </details>
 
 <details>
-<summary><b>Tools, marketplaces and services</b> · เครื่องมือ ตลาด และบริการ — 19</summary>
+<summary><b>Tools, marketplaces and services</b> · เครื่องมือ ตลาด และบริการ — 27</summary>
 
 
 - **[onemansideshow](https://github.com/NaNoBotCo/onemansideshow)**: The kit I run dozens of projects with, alone — free; setup ฿25,000 / US$25,000
 - **[open-weights](https://github.com/NaNoBotCo/open-weights)**: Open Weights · ตำราเปิด — OpenCode on open-weights models: a big-type launcher and a chat window in English and Thai, tested on seven models
 - **[cursitor](https://github.com/NaNoBotCo/cursitor)**: A litigation desk for Claude Code: deadlines with their arithmetic, pleading paper, exhibits, OCR. Pro se US$0 · firms US$25,000
-- **[hongdam-site](https://github.com/NaNoBotCo/hongdam-site)**: [hongdam.net](https://hongdam.net) — bilingual web studio, Chiang Rai: portfolio, AI red-team console, probe market
+- **[hongdam-site](https://github.com/motdang/hongdam-site)**: [hongdam.net](https://hongdam.net) — bilingual web studio, Chiang Rai: portfolio, AI red-team console, probe market
 - **[moving-day](https://github.com/NaNoBotCo/moving-day)**: Moving from one AI to another: export the chats, carry the memories, settle in — ten assistants covered
 - **[nitpick](https://github.com/NaNoBotCo/nitpick)**: The Mac reads 360° street photos first and hands a model only what it could not settle — about a quarter of the context
-- **[traffic-eye](https://github.com/NaNoBotCo/traffic-eye)**: Who is asking for your pages — people, AI crawlers, search engines, scrapers — across your sites, in one place
+- **[traffic-eye](https://github.com/motdang/traffic-eye)**: Who is asking for your pages — people, AI crawlers, search engines, scrapers — across your sites, in one place
 - **[stocktake](https://github.com/NaNoBotCo/stocktake)**: Re-derives what exists across your projects, domains and Cloudflare Workers, instead of remembering it
 - **[uptake](https://github.com/NaNoBotCo/uptake)**: Publishing for machines that copy. A field manual for the web after search, built on 14 days of repository traffic: 961 clones from 501 distinct machines against 36 page views
 - **[scanner](https://github.com/NaNoBotCo/scanner)**: A page scanner that runs in the phone's browser: capture, straighten, flatten, sign, PDF
 - **[pdf-tool](https://github.com/NaNoBotCo/pdf-tool)**: A numbered-menu PDF toolbox: tables to Excel, split, sign, merge, extract
 - **[bridge-vial](https://github.com/NaNoBotCo/bridge-vial)**: How a Thai lab checks a new batch of peptide vials against a sister vial already tested: GC or LC, steps, costs
 - **[newlife-stock](https://github.com/NaNoBotCo/newlife-stock)**: Search, filter and sort 1,031 medicines an Indian wholesaler lists
-- **[homematch](https://github.com/NaNoBotCo/homematch)**: Negotiation-first household-services matchmaking
+- **[homematch](https://github.com/motdang/homematch)**: Negotiation-first household-services matchmaking
 - **[baanstaff](https://github.com/NaNoBotCo/baanstaff)**: Household-staff marketplace + white-label kit (homematch's predecessor)
 - **[flighthelper](https://github.com/NaNoBotCo/flighthelper)**: Comfort-scored flight search with price-drop alerts
 - **[feed-detox](https://github.com/NaNoBotCo/feed-detox)**: A done-*with*-you social-feed cleanup: personalized playbook, customer keeps their own login
 - **[food-pantry](https://github.com/NaNoBotCo/food-pantry)**: OCR pipeline for pantry intake forms
 - **[offramp](https://github.com/NaNoBotCo/offramp)**: The manual for getting paid in crypto and spending it locally without a local bank account
+- **[effpots](https://github.com/NaNoBotCo/effpots)**: effpots — ECG For Flare-ups: your heart on your phone, checked against your doctor's numbers, plus a build-it-yourself ECG kit
+- **[chirograph](https://github.com/NaNoBotCo/chirograph)**: A settlement desk for California state court: the offer ladder with its CCP 998 clocks, a terms check, a closing list
+- **[pells](https://github.com/NaNoBotCo/pells)**: Bank and card statements in; a ledger checked against the printed balances and a Bates-numbered production out
+- **[books-demo](https://github.com/NaNoBotCo/books-demo)**: Double-entry books in a browser with a sample company, in baht or riel. EN · ไทย · ខ្មែរ
+- **[bots](https://github.com/NaNoBotCo/bots)**: A bot sold us a road. Three bots for sale: Scout, Bot Bounty Desk, Earner
+- **[city-kit](https://github.com/NaNoBotCo/city-kit)**: Starter for a city site: paper-cut doodles, round icon map pins, a one-page minisite template
+- **[cards](https://github.com/NaNoBotCo/cards)**: Share cards drawn in a Cloudflare Worker
+- **[earworm](https://github.com/NaNoBotCo/earworm)**: Earworm Log: write down the song stuck in your head and chart it over time. EN · TH
 
 </details>
 
@@ -230,7 +286,7 @@ One JSON record per node, fields carrying where they came from.
 </details>
 
 <details>
-<summary><b>Instruments and odd machines</b> · เครื่องมือแปลกๆ — 5</summary>
+<summary><b>Instruments and odd machines</b> · เครื่องมือแปลกๆ — 6</summary>
 
 
 - **[jovilabe](https://github.com/NaNoBotCo/jovilabe)**: A modeled antique geared instrument for Jupiter's four Galilean moons
@@ -238,6 +294,7 @@ One JSON record per node, fields carrying where they came from.
 - **[kali-yantra](https://github.com/NaNoBotCo/kali-yantra)**: Generative yantra geometry, rendered by script
 - **[swanbot](https://github.com/NaNoBotCo/swanbot)**: A black-swan-aware trading/agent utility
 - **[dead-mans-switch](https://github.com/NaNoBotCo/dead-mans-switch)**: Local, offline check-in switch — fires a payload once if you ever stop checking in
+- **[chronos](https://github.com/NaNoBotCo/chronos)**: Chronos: a tabletop classical time crystal — acoustic levitator, bead gauge, and Python that turns video into a spectrum
 
 </details>
 
@@ -247,7 +304,7 @@ One JSON record per node, fields carrying where they came from.
 
 - **[nanobotco.github.io](https://github.com/NaNoBotCo/nanobotco.github.io)**: This account's personal portal — [live here](https://nanobotco.github.io)
 - **[index](https://github.com/NaNoBotCo/index)**: Everything this account holds, counted once, at one address — [live here](https://nanobotco.github.io/index/)
-- **[defiant-site](https://github.com/NaNoBotCo/defiant-site)**: [defiant.to](https://defiant.to) — expat & medical-tourism concierge, Chiang Mai
+- **[defiant](https://github.com/NaNoBotCo/defiant)**: [defiant.to](https://defiant.to) — expat & medical-tourism concierge, Chiang Mai
 
 </details>
 
