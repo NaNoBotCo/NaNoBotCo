@@ -10,7 +10,7 @@
 
 ---
 
-I make things that work like magic, with digital tools. Some of it is old knowledge I'm carrying into a form machines can read faithfully — manuscripts, taxonomies, living tradition. Some of it is a tool that needed to exist. 146 public repositories; most have a live page.
+I make things that work like magic, with digital tools. Some of it is old knowledge I'm carrying into a form machines can read faithfully — manuscripts, taxonomies, living tradition. Some of it is a tool that needed to exist. Most of the public repositories have a live page.
 
 ฉันสร้างสิ่งที่ทำงานเหมือนเวทมนตร์ด้วยเครื่องมือดิจิทัล — ความรู้โบราณที่เครื่องจักรอ่านได้ และเครื่องมือที่ควรมีอยู่
 

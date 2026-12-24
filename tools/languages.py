@@ -1,6 +1,6 @@
 """Draw assets/languages.svg: languages by bytes across NaNoBotCo's public repos.
 Run: python3 tools/languages.py   (needs gh, signed in)"""
-import json, subprocess, html
+import datetime, json, subprocess, html
 from collections import Counter
 
 def gh(*a):
@@ -16,7 +16,7 @@ COL = ["#d81f2c", "#e7c66c", "#cfc7d6", "#8f2a3a", "#b8962e", "#7a6f86", "#f2ecf
 W, H = 560, 150
 out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="Georgia, serif">',
        f'<rect width="{W}" height="{H}" rx="8" fill="#0a080d"/>',
-       f'<text x="24" y="34" fill="#e7c66c" font-size="17">Languages · {len(repos)} public repos</text>']
+       f'<text x="24" y="34" fill="#e7c66c" font-size="17">Languages · {len(repos)} public repos · {datetime.date.today()}</text>']
 x = 24
 for i, (k, v) in enumerate(top):
     w = max(2, round((W - 48) * v / s))
